@@ -4,6 +4,17 @@ Tri-SSD (Tri-Layer Slice Spec Driven) フレームワークの変更履歴です
 
 形式は [Keep a Changelog](https://keepachangelog.com/ja/1.1.0/) に準拠しています。
 
+## [3.7.0] - 2026-06-22
+
+### Added
+
+- **`coding-agent-discipline` スキル** - コーディングエージェント（AI/LLM）の協業規律を汎用化した Agent Skill（`skills/coding-agent-discipline/SKILL.md`）
+  - 中心命題「AIは正しさでなくもっともらしさを生成する → 検証点をAIの土俵の外（上流の基準供給・下流の生事実）に置く」に基づく
+  - 5本柱で構成: (1)勝手な設計の抑制、(2)確認すべきフォーカスポイント、(3)ドキュメントの書き分け・配置、(4)人間の判断の確度解釈、(5)AIから出すべきエスカレーション
+  - 実行可能なチェックリスト・判断rubric・エスカレーション文例を含む
+  - Tri-SSDのL1/L2/L3→gen-codeワークフローと整合（各層で効く規律を紐づけ）
+  - 3.6.0 で廃止した `skills/` ディレクトリを、汎用協業規律スキルとして再導入
+
 ## [3.6.0] - 2026-03-23
 
 ### Added
